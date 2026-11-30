@@ -29,3 +29,5 @@
 "tmb_dsm_flag_accuracy","Integer","","Recommended","Flag for invalid performance if num_correct/num_responses < .5 (suggests participant responding carelessly or guessing)","0;1","0= No; 1= Yes",""
 "tmb_dsm_flag_medianrtc","Integer","","Recommended","Flag for invalid performance if medianRTc < 300 ms (implausibly fast reaction time)","0;1","0= No; 1= Yes",""
 "tmb_dsm_flag_cvrtc","Integer","","Recommended","Flag for invalid performance if sdRTc/medianRTc > 1 (suggests participant not engaged with task)","0;1","0= No; 1= Yes",""
+"dsc_total_trials","Integer","","Recommended","The maximum index number among trials; the total number of test trials completed.","","",""
+"dsc_mean_rt","Float","","Recommended","The average response time across all test trials.","","",""

@@ -110,3 +110,4 @@
 "sa_byjump","Integer","","Recommended","Method of Attempt: Jumping from places (excluding drowning)","1;2;9","1=No; 2=Yes; 9=Unknown/missing",""
 "sa_bysubst","Integer","","Recommended","Method of Attempt: Substance ingestion/medication overdose","1;2;9","1=No; 2=Yes; 9=Unknown/missing",""
 "s_vas","Float","","Recommended","Show how extreme you are experiencing each of the feelings and moods right now at the current moment: Urge to kill myself","0::100","0=None; 100=Extreme",""
+"suicide_attempt_exposome_score","Float","","Recommended","Aggregated suicide-attempt exposome score","","Z-score of a weighted exposomic score derived from summing significant risk and protective exposures associated with suicide attempt",""

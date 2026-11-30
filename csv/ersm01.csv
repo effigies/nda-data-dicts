@@ -135,3 +135,4 @@
 "onlvic_week19","Integer","","Recommended","Week 19: Online Victimization","0;1","0= Text does not contain harassment content; 1= Text contains harassment content",""
 "onlvic_week20","Integer","","Recommended","Week 20: Online Victimization","0;1","0= Text does not contain harassment content; 1= Text contains harassment content",""
 "onlvic_week21","Integer","","Recommended","Week 21: Online Victimization","0;1","0= Text does not contain harassment content; 1= Text contains harassment content",""
+"ersm4","Integer","","Recommended","When you use social media, how often do you - Feel less alone?","0::4","0=Never; 1=Hardly Ever; 2=Sometimes; 3=Often; 4=Always",""
