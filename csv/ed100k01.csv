@@ -7,7 +7,7 @@
 "birth_year","Integer","","Recommended","Year of Birth","","","birthyear"
 "ca10","Float","","Recommended","Age (years)","","","age"
 "race","String","100","Recommended","Race of study subject","American Indian/Alaska Native; Asian; Hawaiian or Pacific Islander; Black or African American; White; More than one race; Unknown or not reported; Other Non-White; Other; Prefer not to say","",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
 "family_edhx","Integer","","Recommended","Have any of your biological parents, siblings, or children ever had an eating disorder?","0;1;-9;-99","0 = No; 1 = Yes; -9 = I don't know; -99 = Prefer not to answer",""
 "pds_height_now_1","Float","","Recommended","How tall are you now? Specify in Meters","","","height_m"
 "height_in","Float","","Recommended","How tall are you?","","Inches","height"

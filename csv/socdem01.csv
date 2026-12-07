@@ -8,7 +8,7 @@
 "groups","Integer","","Recommended","Group","0;1","0=Control; 1=Case","arm,condition,group"
 "matched_pair","String","30","Recommended","Matched Pair","","",""
 "record_ses_f","Integer","","Recommended","Record Status","1::7","1= Done ; 2= Not Done ; 3= Withdrawn ; 4= Skipped/Missing ; 5= Deceased ; 6= Site could not reach subject ; 7= Refused","record_status_a"
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","de05am,demo2,demo_ethnic,demo_ethnicity,ethn,ethnic,ethnic_category,hispanic,hispanic_par,p_latino,sub_ethnicity"
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","de05am,demo2,demo_ethnic,demo_ethnicity,ethn,ethnic,ethnic_category,hispanic,hispanic_par,p_latino,sub_ethnicity"
 "race","String","100","Recommended","Race of study subject","American Indian/Alaska Native; Asian; Hawaiian or Pacific Islander; Black or African American; White; More than one race; Unknown or not reported; Other Non-White; Other; Prefer not to say","","demo3,demo_race,demog_04,race_category,race_ethnicity,race_par"
 "ethnic_group","String","255","Recommended","Ethnic group","","","if_yes_ask_for_clarificati,other_race"
 "bio_parent","Integer","","Recommended","Are you a biological parent to the child","0;1; -99; 88; 77","0=No; 1=Yes; -99= N/A ; 88= Missing ; 77= Refused",""

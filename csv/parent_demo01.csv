@@ -383,7 +383,7 @@
 "phi1","Integer","","Recommended","Type of interview","1::5","1 = In person; 2 = Phone; 3 = Mail; 4 = SIG-O only; 5 = Carp only",""
 "race","String","100","Recommended","Race of study subject","American Indian/Alaska Native; Asian; Hawaiian or Pacific Islander; Black or African American; White; More than one race; Unknown or not reported; Other Non-White; Other; Prefer not to say","","race1"
 "ethnic_group","String","255","Recommended","Ethnic group","","",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
 "homeless","Integer","","Recommended","Homeless in past 6 months","0;1","0 = No; 1 = Yes",""
 "homeless_age","String","50","Recommended","How old were you the first time you were homeless? ","","",""
 "d9aa","Integer","","Recommended","How many times have you moved","","",""

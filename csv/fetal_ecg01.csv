@@ -55,3 +55,5 @@
 "fecg_rejected_qs","Integer","","Recommended","Total 60 second epochs in quiet state rejected for bad data","","",""
 "fecg_rejectedpct_as","Float","","Recommended","Percent of 60 second epochs in active state rejected for bad data","0::100","",""
 "fecg_rejectedpct_qs","Float","","Recommended","Percent of 60 second epochs in quiet state rejected for bad data","0::100","",""
+"fetal_age","Integer","","Recommended","Age of the fetus (i.e., gestational age) in days","0::322","",""
+"fetal_age_type","Integer","","Recommended","Type of gestational age used for fetal_age","1;2","1 = Postovulatory gestational age, defined as days since the last ovulation, expected term of 266 days; 2 = Postmenstrual gestational age, days since the last menstrual period, expected term of 280 days",""

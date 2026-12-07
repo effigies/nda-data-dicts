@@ -282,7 +282,7 @@
 "biorepository_name","String","100","Recommended","Biorepository where sample is stored","","",""
 "patient_id_biorepository","String","100","Recommended","Biorepository Patient ID","","",""
 "race","String","100","Recommended","Race of study subject","American Indian/Alaska Native; Asian; Hawaiian or Pacific Islander; Black or African American; White; More than one race; Unknown or not reported; Other Non-White; Other; Prefer not to say","",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","dem_ethnicity"
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","dem_ethnicity"
 "efamno","String","25","Recommended","Study family ID as assigned by Genetic Contributions of Negative Valence Systems to Internalizing Pathways study staff ","","",""
 "clcontactid","String","20","Recommended","Study family ID as assigned by Mid Atlantic Twin Registry staff ","","",""
 "pair_number","Integer","","Recommended","Twin pair birth order","","",""

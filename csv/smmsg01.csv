@@ -727,3 +727,7 @@
 "hypo2_harmer_talk_text","String","4000","Recommended","Who else would you talk to if you saw content or comments that show or encourage self-harm on social media?","","",""
 "hypo2_harmer_other","Integer","","Recommended","You indicated that you did not use social media in the past 24 hours. What would you likely do if you saw content or comments that show or encourage self-harm on social media? I would do something else","0;1;98;99","0=No; 1=Yes; 98=I'm not sure; 99=I prefer not to answer",""
 "hypo2_harmer_text","String","4000","Recommended","What else would you do if you saw content or comments that show or encourage self-harm on social media?","","",""
+"timepoint_wave","Integer","","Recommended","Timepoint Wave data collected","1::4","1 = Wave 1; 2 = Wave 2; 3 = Wave 3; 4= Wave 4",""
+"smhelp01","Integer","","Recommended","How much support have you received from adults, like parents or teachers, with how to use privacy settings on social media?","0::2","0 = Not at all; 1 = A little; 2 = A lot",""
+"smhelp02","Integer","","Recommended","How much support have you received from adults, like parents or teachers, with what to do if something is upsetting on social media?","0::2","0 = Not at all; 1 = A little; 2 = A lot",""
+"smhelp03","Integer","","Recommended","How much support have you received from adults, like parents or teachers, with best ways to use social media?","0::2","0 = Not at all; 1 = A little; 2 = A lot",""

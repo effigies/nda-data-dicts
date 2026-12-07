@@ -91,7 +91,7 @@
 "mother_edu_level_18","Integer","","Recommended","Highest level of education mother/stepmother/female guardian completed before you turned 18","0::9; 99","0=No high school diploma; 1=GED; 2=High school; 3=Technical training; 4=Some college, no degree; 5=Associate degree; 6=Bachelors degree; 7=Masters degree; 8=MD/PhD/JD/PharmD; 9=Unknown; 99=Do not wish to answer",""
 "fa_occup_5yo","String","250","Recommended","What was the occupation of your father/stepfather/male guardian when you were 5 years old?","","",""
 "fa_occup_10yo","String","250","Recommended","What was the occupation of your father/stepfather/male guardian when you were 10 years old?","","",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","ethnic"
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","ethnic"
 "fa_occup_15yo","String","250","Recommended","What was the occupation of your father/stepfather/male guardian when you were 15 years old?","","",""
 "mo_occup_5yo","String","250","Recommended","What was the occupation of your mother/stepmother/female guardian when you were 5 years old?","","",""
 "mo_occup_10yo","String","250","Recommended","What was the occupation of your mother/stepmother/female guardian when you were 10 years old?","","",""

@@ -33,7 +33,7 @@
 "cell_id_biorepository","String","100","Recommended","","Biorepository cell line ID","","",""
 "adi_dx","String","15","Recommended","","ADI: Diagnosis","","",""
 "ados_dx","String","15","Recommended","","ADOS Diagnosis","","",""
-"ethnicity","String","30","Recommended","","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
+"ethnicity","String","30","Recommended","","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
 "site","String","101","Recommended","","Site","","Study Site",""
 "longform_id","String","50","Recommended","","Long form of Subject ID","","",""
 "visit","String","60","Recommended","","Visit name","","e.g., Baseline, 6-Month Follow Up, Year 2, Daily",""

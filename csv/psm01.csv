@@ -154,3 +154,4 @@
 "nih_picseq_ts","Float","","Recommended","Picture Sequence - Age-Gender-Corrected T-score","","",""
 "nih_picseq_agess_se","Float","","Recommended","Picture Sequence Memory- Age-Adjusted Standard Score SE","","",""
 "nih_picseq_ageedu_ts","Float","","Recommended","Picture Sequence Memory- Age- and Education- Adjusted T-Score","","",""
+"tbx_version","Integer","","Recommended","Toolbox Test version number","","1=Toolbox V1; 2=Toolbox V2; 3=Toolbox V3; etc.",""

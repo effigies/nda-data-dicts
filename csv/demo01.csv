@@ -129,7 +129,7 @@ digit relates to the specific adjudicator who completed the adjudication form.",
 "outreach_type1","Integer","","Recommended","Communication type","1::5","1 = Phone call ; 2 = Email ; 3 = Postal letter ; 4 = Phone text ; 5 = In person",""
 "locator_type1","Integer","","Recommended","Communication type","1::5","1 = Phone call ; 2 = Email ; 3 = Postal letter ; 4 = Phone text ; 5 = In person",""
 "otherrace","String","200","Recommended","specify other race","","The following questions are about you or the child's family.","race_otr"
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
 "btaa3","Float","","Recommended","Length of session (minutes)","","999=Legitmately skipped","session_length"
 "attempted_calls","Integer","","Recommended","Attempted Calls (including completed call)","","","cvlt_notes"
 "contact_type","Integer","","Recommended","Contact type","1::5","1 = Suicide Prevention Intervention Session - Completed ; 2 = Suicide Prevention Intervention Session - Partial ; 3 = Follow-up Session - Completed ; 4 = Follow-up Session - Partial ; 5 = Adverse Event/Severe Adverse Event only",""

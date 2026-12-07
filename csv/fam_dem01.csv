@@ -302,7 +302,7 @@
 "fspgod","String","70","Recommended","Subject's gender OTHER describe","","",""
 "subinsoth","Integer","","Recommended","Is the subject covered by private or public (e.g., Medicaid) health insurance plan? Other specify","","",""
 "famincome","Integer","","Recommended","Total family income before taxes:","1::7","1= Less than $5000; 2= $5000 to $14999; 3= $15000 to $30000; 4= $30001 to $50000; 5= $50001 to $75000; 6= $75001 to $90000; 7= More than $90000",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer",""
 "living_notes","String","255","Recommended","Living arrangements (specify)","","",""
 "fthtpe","Integer","","Recommended","father type","1::4","1= Biological Father; 2= Step Father; 3= Foster Father; 4= Adoptive Father",""
 "fthdiv","Integer","","Recommended","father if divorced or separated","1;2","1= Receiving Support; 2= Not Receiving Support",""

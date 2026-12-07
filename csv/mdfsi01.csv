@@ -31,7 +31,7 @@
 "mdfsi25","Integer","","Recommended","I make more mistakes than usual","0::4","0= Not at all; 1= A little; 2= Moderately; 3= Quite a bit; 4= Extremely",""
 "mdfsi26","Integer","","Recommended","My body feels heavy all over","0::4","0= Not at all; 1= A little; 2= Moderately; 3= Quite a bit; 4= Extremely",""
 "mdfsi27","Integer","","Recommended","I am forgetful","0::4","0= Not at all; 1= A little; 2= Moderately; 3= Quite a bit; 4= Extremely",""
-"an2","Integer","","Recommended","In the past 7 days... I feel tired","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much","mdfsi28"
+"an2","Integer","","Recommended","The next items are about sleep. In the past 7 days...I felt tired.","1::5;8888","1 = Not at all; 2 = A little bit; 3 = Somewhat; 4 = Quite a bit; 5 = Very much; 8888 = Skipped","mdfsi28"
 "tii_49","Integer","","Recommended","I feel calm","1::5; -99","1=not at all; 2= a little; 3= moderately; 4= quite a bit; 5= extremely; -99 = missing","mdfsi29"
 "mdfsi30","Integer","","Recommended","I am distressed","0::4","0= Not at all; 1= A little; 2= Moderately; 3= Quite a bit; 4= Extremely",""
 "mdfsi_gen","Integer","","Recommended","MFSI General Subscale Score","","",""

@@ -432,3 +432,4 @@
 "tpvt_ts","Float","","Recommended","Age-Gender-Corrected T-score","","",""
 "tpvt_agess_se","Float","","Recommended","Age-Adjusted Standard Score SE","","",""
 "tpvt_ageedu_ts","Float","","Recommended","Age-Education-Adjusted T-Score","","",""
+"tbx_version","Integer","","Recommended","Toolbox Test version number","","1=Toolbox V1; 2=Toolbox V2; 3=Toolbox V3; etc.",""

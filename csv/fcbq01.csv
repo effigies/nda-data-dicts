@@ -10,7 +10,7 @@
 "fspliv","String","20","Recommended","If born outside of U.S., How many years have you been in the U.S.?","","",""
 "race","String","100","Required","Race of study subject","American Indian/Alaska Native; Asian; Hawaiian or Pacific Islander; Black or African American; White; More than one race; Unknown or not reported; Other Non-White; Other; Prefer not to say","","fsgdesr"
 "fsprg","String","150","Recommended","In your own words, to which race(s) or racial group(s) do you belong?","","",""
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","fsgdese"
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","fsgdese"
 "fsrimp","Integer","","Recommended","How important is your race to who you are?","1::4","1= (1) Very important to who I am; 2= (2) Somewhat important to who I am; 3= (3) Not very important to who I am; 4= (4) Not at all important to who I am",""
 "fspeg","String","20","Recommended","In your own works, to which ethnic group do you belong?","","",""
 "fspplbel","String","20","Recommended","What race do other people usually think you belong to?","","",""

@@ -51,7 +51,7 @@
 "fatimp55","Integer","","Recommended","In the past 7 days... How often did you have to force yourself to get up and do things because of your fatigue?","1::5","1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Always",""
 "fatimp56","Integer","","Recommended","In the past 7 days... How often were you too tired to socialize with your friends?","1::5","1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Always",""
 "an1","Integer","","Recommended","In the past 7 days... I feel listless (""washed out"")","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much",""
-"an2","Integer","","Recommended","In the past 7 days... I feel tired","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much",""
+"an2","Integer","","Recommended","The next items are about sleep. In the past 7 days...I felt tired.","1::5;8888","1 = Not at all; 2 = A little bit; 3 = Somewhat; 4 = Quite a bit; 5 = Very much; 8888 = Skipped",""
 "an3","Integer","","Recommended","In the past 7 days... I have trouble starting things because I am tired","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much",""
 "an4","Integer","","Recommended","In the past 7 days... I have trouble finishing things because I am tired","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much",""
 "an5","Integer","","Recommended","In the past 7 days... I have energy","1::5","1=Not at all; 2=A little bit; 3=Somewhat; 4=Quite a bit; 5=Very much",""

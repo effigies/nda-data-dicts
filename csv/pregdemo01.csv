@@ -84,7 +84,7 @@
 "employment10","Integer","","Recommended","What is your employment status? Unable to work","0;1","0=Unchecked; 1=Checked","employment___10"
 "employment11","Integer","","Recommended","What is your employment status? Receiving disability benefits (such as SSDI, VA disability benefits, etc)","0;1","0=Unchecked; 1=Checked","employment___11"
 "house__income01","Integer","","Recommended","Household income:","1::5","1=Under $20,000 per year; 2=$20,001 - $40,000 per year; 3=$40,001 - $60,000 per year; 4=$60,001 - $80,000 per year; 5=More than $80,000 per year","house_income"
-"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","demo_ethnicity"
+"ethnicity","String","30","Recommended","Ethnicity of participant","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","Hispanic or Latino; Not Hispanic or Latino; Unknown; Prefer not to answer","demo_ethnicity"
 "live_births","Integer","","Recommended","How many live births have you had?","0::8","0=0;1=1;2=2;3=3;4=4;5=5;6=6, 7=7; 8=8 or more",""
 "wk_gestation","Integer","","Recommended","Number of weeks gestation:","","",""
 "childrenlive_under18","Integer","","Recommended","How many children under the age of 18 currently live with you (including biological, stepchildren, foster children, etc.)?","","","children"
