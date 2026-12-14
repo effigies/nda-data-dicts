@@ -364,3 +364,4 @@
 "tmb_flank_sdrtc","Float","","Recommended","Standard deviation of reaction times of correct responses to test trials (ms)","","",""
 "tmb_flank_medianrt_congruent","Float","","Recommended","Median reaction time of responses to congruent test trials (ms)","","",""
 "tmb_flank_medianrt_incongruent","Float","","Recommended","Median reaction time of responses to incongruent test trials (ms)","","",""
+"tbx_version","Integer","","Recommended","Toolbox Test version number","","1=Toolbox V1; 2=Toolbox V2; 3=Toolbox V3; etc.",""

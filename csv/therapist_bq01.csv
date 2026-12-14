@@ -73,3 +73,5 @@
 "supervision_cbt_yn","Integer","","Recommended","Have you received supervision or consultation to provide CBT?","0;1","0=No; 1=Yes",""
 "supervision_20_hrs","Integer","","Recommended","In total, have you received more or less than 20 hours of supervision/consultation to provide CBT?","1::3","1=Less than 20 hours; 2=More than 20 hours; 3=Unsure",""
 "highest_degree","Integer","","Recommended","CBT - Highest Degree Obtained","1::3;-99","1=Bachelor's Degree; 2=Master's Degree; 3=Doctorate; -99=Prefer not to Disclose",""
+"cbt_allegiance_alt","String","4000","Recommended","To what extent is CBT the primary theoretical model that guides the therapy you provide?","","",""
+"licensed_pro_alt","Integer","","Recommended","Are you licensed?","0::2","0=No; 1=Yes; 2=In process - Licensure expected within the next year",""

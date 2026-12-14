@@ -168,3 +168,4 @@
 "nih_ls_rs","Integer","","Recommended","List Sort Working Memory Test (LSWMT) - Raw Score","","",""
 "lswmt_agess_se","Float","","Recommended","Age adjusted Standard Score (SE)","","",""
 "lswmt_ageedu_ts","Float","","Recommended","Age and Education adjusted T-Score","","",""
+"tbx_version","Integer","","Recommended","Toolbox Test version number","","1=Toolbox V1; 2=Toolbox V2; 3=Toolbox V3; etc.",""

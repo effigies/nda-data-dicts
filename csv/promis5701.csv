@@ -73,3 +73,4 @@
 "pf21","Integer","","Recommended","Are you able to go up and down stairs at a normal pace?","1::5","5= Without any difficulty; 4= With a little difficulty; 3= With some difficulty; 2= With much difficulty; 1= Unable to do",""
 "pf23","Integer","","Recommended","Are you able to go for a walk for at least 15 minutes?","1::5","5= Without any difficulty; 4= With a little difficulty; 3= With some difficulty; 2= With much difficulty; 1= Unable to do",""
 "pf53","Integer","","Recommended","Are you able to run errands and shop?","1::5","5= Without any difficulty; 4= With a little difficulty; 3= With some difficulty; 2= With much difficulty; 1= Unable to do",""
+"visit","String","60","Recommended","Visit name","","e.g., Baseline, 6-Month Follow Up, Year 2, Daily",""

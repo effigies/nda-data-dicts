@@ -55,3 +55,4 @@
 "sis_42","Integer","","Recommended","When my parents have an argument… I act like it's no big deal, even though it is","1::4","1=Not at all true of me; 2=A little true of me; 3=Somewhat true of me; 4=Very true of me",""
 "sis_43","Integer","","Recommended","When my parents have an argument… I don't let anyone know that it bothers me","1::4","1=Not at all true of me; 2=A little true of me; 3=Somewhat true of me; 4=Very true of me",""
 "sis_44","Integer","","Recommended","After my parents argue… I keep thinking about how bad things are","1::4","1=Not at all true of me; 2=A little true of me; 3=Somewhat true of me; 4=Very true of me",""
+"sis_sf_17","Integer","","Recommended","When my parents argue, I'm afraid that something bad will happen.","1::4","1=Not at all true of me; 2=A little true of me; 3=Somewhat true of me; 4=Very true of me",""

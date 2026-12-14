@@ -334,3 +334,4 @@
 "read_ts","Float","","Recommended","Oral Reading - Age-Gender-Corrected T-score","","",""
 "read_agess_se","Float","","Recommended","Read Age-Adjusted Standard Score SE","","",""
 "read_ageedu_ts","Float","","Recommended","Read Age- and Education- Adjusted T-Score","","",""
+"tbx_version","Integer","","Recommended","Toolbox Test version number","","1=Toolbox V1; 2=Toolbox V2; 3=Toolbox V3; etc.",""
